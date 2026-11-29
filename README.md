@@ -16,13 +16,10 @@ Witryna składa się ze strony głównej oraz trzech podstron:
 - **Bootstrap** – gotowe komponenty i wsparcie responsywności.
 
 ## Wykorzystane zdjęcia
-https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85 – strona główna
-
-https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=960&q=80 - Grecja
-
-https://images.unsplash.com/photo-1616234643798-12dc87da67b4?auto=format&fit=crop&w=960&q=80 – Włochy
-
-https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=960&q=80 – egzotyka
+- **Strona główna** – https://images.unsplash.com/photo-1507525428034-b723cf961d3e
+- **Grecja** –  https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e
+- **Włochy** – https://images.unsplash.com/photo-1616234643798-12dc87da67b4
+- **Egzotyka** – https://images.unsplash.com/photo-1514282401047-d79a71a590e8
 ## Responsywność
 Strona została zaprojektowana z uwzględnieniem podejścia mobile-first. Za pomocą CSS Grid, Flexbox oraz reguł @media układ strony dostosowuje się do różnych rozmiarów ekranów.
 Przykładowo karty wycieczek są wyświetlane w jednej kolumnie na telefonach, w dwóch kolumnach na tabletach, a w trzech kolumnach na większych ekranach. Dodatkowo zastosowano elastyczne rozmiary elementów oraz odpowiednie odstępy, aby zapewnić czytelność strony.
