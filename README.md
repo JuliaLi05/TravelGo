@@ -18,12 +18,13 @@ Witryna składa się ze strony głównej oraz trzech podstron:
 ## Elementy graficzne
 **Logo:** Logo TravelGo zostało wykonane z wykorzystaniem znaku Unicode przedstawiającego samolot (✈ - U+2708) oraz tekstowej nazwy biura podróży. Jego wygląd dostosowano za pomocą CSS:
 
+```css
 .logo {
     color: var(--turkus);
     font-size: 1.6rem;
     font-weight: 800;
 }
-
+```
 **Wykorzystane zdjęcia:**
 - **Strona główna** – https://images.unsplash.com/photo-1507525428034-b723cf961d3e
 - **Grecja** –  https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e
