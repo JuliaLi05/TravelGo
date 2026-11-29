@@ -15,11 +15,21 @@ Witryna składa się ze strony głównej oraz trzech podstron:
 - **CSS3** – wygląd, układ oraz efekty wizualne.
 - **Bootstrap** – gotowe komponenty i wsparcie responsywności.
 
-## Wykorzystane zdjęcia
+## Elementy graficzne
+**Logo:** Logo TravelGo zostało wykonane z wykorzystaniem znaku Unicode przedstawiającego samolot (✈ - U+2708) oraz tekstowej nazwy biura podróży. Jego wygląd dostosowano za pomocą CSS:
+
+.logo {
+    color: var(--turkus);
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+**Wykorzystane zdjęcia:**
 - **Strona główna** – https://images.unsplash.com/photo-1507525428034-b723cf961d3e
 - **Grecja** –  https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e
 - **Włochy** – https://images.unsplash.com/photo-1616234643798-12dc87da67b4
 - **Egzotyka** – https://images.unsplash.com/photo-1514282401047-d79a71a590e8
+  
 ## Responsywność
 Strona została zaprojektowana z uwzględnieniem podejścia mobile-first. Za pomocą CSS Grid, Flexbox oraz reguł @media układ strony dostosowuje się do różnych rozmiarów ekranów.
 Przykładowo karty wycieczek są wyświetlane w jednej kolumnie na telefonach, w dwóch kolumnach na tabletach, a w trzech kolumnach na większych ekranach. Dodatkowo zastosowano elastyczne rozmiary elementów oraz odpowiednie odstępy, aby zapewnić czytelność strony.
