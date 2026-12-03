@@ -11,7 +11,6 @@
     * { box-sizing: border-box; }
     body { margin: 0; color: var(--granat); font-family: Arial, sans-serif; }
     a { text-decoration: none; }
-    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {outline: 3px solid #ffcb5c; outline-offset: 3px;}
     img { max-width: 100%; height: auto; }
     .logo { color: var(--turkus); font-size: 1.6rem; font-weight: 800; }
     .menu { display: flex; gap: 1.5rem; flex-wrap: wrap; }
@@ -89,8 +88,6 @@
     .faq p { margin: 1rem 0 0; }
     @media (min-width: 64rem) { .oferty { grid-template-columns: repeat(3, minmax(0,1fr)); } .wartosci { grid-template-columns: repeat(3,minmax(0,1fr)); } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
-    /* Układ kontaktu: trzy karty, a pod nimi szeroki formularz */
     .dane-kontaktowe { padding: 0; }
     .kontakt-grid { max-width: 1140px; margin-inline: auto; gap: 3.5rem; }
     .kontakt-karty { max-width: none; }
@@ -107,6 +104,7 @@
     .formularz-pola .pole { min-width: 0; }
     .formularz-pola .form-control { min-height: 3rem; background: #fff; }
     .formularz-pola textarea.form-control { min-height: 11rem; }
+    .wskazowka-pola { display: block; margin-top: .35rem; font-size: .875rem; color: #435b6b; }
     .formularz-akcje { margin-top: 1.75rem; display: flex; justify-content: center; }
     .formularz-akcje .przycisk { min-width: 15rem; }
     .kontakt-karta a:focus-visible { outline: 3px solid #ffcb5c; outline-offset: 3px; }
@@ -114,6 +112,16 @@
       .formularz-pola { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .formularz-pola .pole-pelna { grid-column: 1 / -1; }
     }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #ffcb5c;
+      outline-offset: 3px;
+    }
+    .oznaczenie-wymagane { color: #a12626; font-weight: 800; }
+    .informacja-wymagane { margin: 0 0 1.25rem; font-size: .95rem; }
+    .bez-lamania { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -169,24 +177,29 @@
       <section class="formularz-sekcja" aria-labelledby="formularz-naglowek">
         <h2 id="formularz-naglowek" class="tytul">Formularz kontaktowy</h2>
         <div class="formularz-panel">
-          <p class="formularz-opis">Masz pytania dotyczące podróży? Wypełnij pola poniżej. Przycisk otworzy Twój program pocztowy — wiadomość nie zostanie wysłana automatycznie.</p>
+          <p class="formularz-opis">Masz pytania dotyczące podróży? Wypełnij pola poniżej. Przycisk otworzy Twój program <span class="bez-lamania">pocztowy — wiadomość</span> nie zostanie wysłana automatycznie.</p>
+          <p class="informacja-wymagane">Pola oznaczone <span class="oznaczenie-wymagane" aria-hidden="true">*</span> są wymagane.</p>
           <form action="mailto:kontakt@travelgo.pl" method="post" enctype="text/plain">
             <div class="formularz-pola">
               <div class="pole">
-                <label for="imie" class="form-label">Imię i nazwisko</label>
-                <input id="imie" name="Imie i nazwisko" class="form-control" type="text" autocomplete="name" required maxlength="100">
+                <label for="imie" class="form-label">Imię i nazwisko <span class="oznaczenie-wymagane" aria-hidden="true">*</span></label>
+                <input id="imie" name="Imie i nazwisko" class="form-control" type="text" autocomplete="name" minlength="3" maxlength="100" required aria-describedby="imie-pomoc">
+                <small id="imie-pomoc" class="wskazowka-pola">Wpisz co najmniej 3 znaki.</small>
               </div>
               <div class="pole">
-                <label for="email" class="form-label">Adres e-mail</label>
-                <input id="email" name="Email nadawcy" class="form-control" type="email" autocomplete="email" required maxlength="150">
+                <label for="email" class="form-label">Adres e-mail <span class="oznaczenie-wymagane" aria-hidden="true">*</span></label>
+                <input id="email" name="Email nadawcy" class="form-control" type="email" autocomplete="email" maxlength="150" required aria-describedby="email-pomoc">
+                <small id="email-pomoc" class="wskazowka-pola">Podaj adres e-mail, np. nazwa@example.com.</small>
               </div>
               <div class="pole pole-pelna">
-                <label for="temat" class="form-label">Temat wiadomości</label>
-                <input id="temat" name="Temat" class="form-control" type="text" required maxlength="120">
+                <label for="temat" class="form-label">Temat wiadomości <span class="oznaczenie-wymagane" aria-hidden="true">*</span></label>
+                <input id="temat" name="Temat" class="form-control" type="text" minlength="5" maxlength="120" required aria-describedby="temat-pomoc">
+                <small id="temat-pomoc" class="wskazowka-pola">Temat powinien zawierać od 5 do 120 znaków.</small>
               </div>
               <div class="pole pole-pelna">
-                <label for="wiadomosc" class="form-label">Wiadomość</label>
-                <textarea id="wiadomosc" name="Wiadomosc" class="form-control" rows="6" required maxlength="4000"></textarea>
+                <label for="wiadomosc" class="form-label">Wiadomość <span class="oznaczenie-wymagane" aria-hidden="true">*</span></label>
+                <textarea id="wiadomosc" name="Wiadomosc" class="form-control" rows="6" minlength="10" maxlength="4000" required aria-describedby="wiadomosc-pomoc"></textarea>
+                <small id="wiadomosc-pomoc" class="wskazowka-pola">Wiadomość powinna zawierać od 10 do 4000 znaków.</small>
               </div>
             </div>
             <div class="formularz-akcje">
@@ -196,6 +209,11 @@
         </div>
       </section>
     </div></section>
+  </main>
+  <footer>TravelGo · Kontakt: <a class="footer-link" href="mailto:kontakt@travelgo.pl">kontakt@travelgo.pl</a> <span aria-hidden="true">·</span> © 2026</footer>
+</body>
+</html>
+
   </main>
   <footer>TravelGo · Kontakt: <a class="footer-link" href="mailto:kontakt@travelgo.pl">kontakt@travelgo.pl</a> <span aria-hidden="true">·</span> © 2026</footer>
 </body>
