@@ -53,12 +53,21 @@ Sekcja została wykonana z wykorzystaniem elementów HTML5:
 - `<summary>` – wyświetla treść pytania, którego kliknięcie powoduje rozwinięcie odpowiedzi.
 Wygląd sekcji został dostosowany za pomocą CSS. Zastosowano m.in. selektor `.faq[open]`, który zmienia wygląd rozwiniętego elementu.
 ### Formularz kontaktowy 
-FNa podstronie Kontakt znajduje się formularz kontaktowy zawierający cztery pola:
+Na podstronie Kontakt znajduje się formularz kontaktowy zawierający cztery pola:
 - **Imię i nazwisko** – pole tekstowe (input type="text").
 - **Adres e-mail** – pole z podstawową walidacją poprawności adresu (input type="email").
 - **Temat wiadomości** – pole tekstowe (input type="text").
 - **Wiadomość** – wielowierszowe pole tekstowe (textarea).
 Do stylizacji formularza wykorzystano klasy Bootstrapa form-control i form-label. Pola formularza zostały rozmieszczone w responsywnym układzie – na większych ekranach imię i nazwisko oraz adres e-mail znajdują się obok siebie, natomiast na urządzeniach mobilnych są wyświetlane jedno pod drugim.
+#### Walidacja formularza
+Zastosowano następujące atrybuty:
+- required – oznacza pole jako obowiązkowe.
+- type="email" – sprawdza podstawową poprawność formatu adresu e-mail.
+- minlength – określa minimalną liczbę znaków.
+- maxlength – określa maksymalną liczbę znaków.
+Wszystkie wymagane pola zostały oznaczone gwiazdką (*). Pod polami umieszczono również wskazówki informujące użytkownika o wymaganej długości tekstu.
+Dodatkowo zastosowano atrybut aria-describedby, który łączy pola formularza z ich opisami, zwiększając dostępność dla osób korzystających z czytników ekranu.
+Podczas nawigacji klawiaturą aktywne elementy są wyróżniane za pomocą pseudoklasy CSS :focus-visible.
 #### Rozszerzane pole wiadomości
 Pole Wiadomość zostało utworzone za pomocą elementu HTML <textarea>, który umożliwia wpisywanie dłuższego tekstu w wielu wierszach.
 W przeciwieństwie do standardowego pola <input>, element <textarea> może być ręcznie rozszerzany przez użytkownika, jeśli pozwalają na to ustawienia przeglądarki i CSS. Dzięki temu można dostosować jego wysokość do długości wpisywanej wiadomości.
