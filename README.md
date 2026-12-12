@@ -53,7 +53,7 @@ Na podstronie O nas znajduje się sekcja FAQ (Frequently Asked Questions), zawie
 Sekcja została wykonana z wykorzystaniem elementów HTML5:
 - `<details>` – umożliwia rozwijanie i zwijanie odpowiedzi.
 - `<summary>` – wyświetla treść pytania, którego kliknięcie powoduje rozwinięcie odpowiedzi.
-- 
+  
 Wygląd sekcji został dostosowany za pomocą CSS. Zastosowano m.in. selektor `.faq[open]`, który zmienia wygląd rozwiniętego elementu.
 ### Formularz kontaktowy 
 Na podstronie Kontakt znajduje się formularz kontaktowy zawierający cztery pola:
