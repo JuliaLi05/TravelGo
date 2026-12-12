@@ -9,6 +9,7 @@ Witryna składa się ze strony głównej oraz trzech podstron:
 - **Wycieczki (wycieczki.html)** – prezentuje przykładowe kierunki podróży w formie kart ze zdjęciami, opisami i przyciskami.
 - **O nas (o-nas.html)** – zawiera informacje o biurze podróży, jego wartościach oraz sekcję najczęściej zadawanych pytań (FAQ).
 - **Kontakt (kontakt.html)** – zawiera formularz kontaktowy umożliwiający przygotowanie wiadomości e-mail.
+Ponadto załączono mockup strony, który ilustruje jej graficzny wygląd.
 
 ## Wykorzystane technologie
 - **HTML5** – struktura i zawartość strony.
