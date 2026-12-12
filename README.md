@@ -6,7 +6,7 @@ Celem projektu jest stworzenie estetycznej, intuicyjnej i responsywnej witryny p
 ## Struktura strony
 Witryna składa się ze strony głównej oraz trzech podstron:
 - **Strona główna (glowna.html)** – przedstawia biuro podróży TravelGo, zawiera baner powitalny, popularne kierunki wycieczek oraz krótki opis działalności.
-- **Wycieczki (wycieczki.html)** – prezentuje przykładowe kierunki podróży w formie kart ze zdjęciami, opisami i przyciskami.
+- **Wycieczki (wycieczki.html)** – prezentuje przykładowe kierunki podróży w formie kart ze zdjęciami, opisami i przyciskami odnoszącymi do sekcji kontaktu (Zapytaj o wycieczkę).
 - **O nas (o-nas.html)** – zawiera informacje o biurze podróży, jego wartościach oraz sekcję najczęściej zadawanych pytań (FAQ).
 - **Kontakt (kontakt.html)** – zawiera formularz kontaktowy umożliwiający przygotowanie wiadomości e-mail.
 
@@ -53,13 +53,15 @@ Na podstronie O nas znajduje się sekcja FAQ (Frequently Asked Questions), zawie
 Sekcja została wykonana z wykorzystaniem elementów HTML5:
 - `<details>` – umożliwia rozwijanie i zwijanie odpowiedzi.
 - `<summary>` – wyświetla treść pytania, którego kliknięcie powoduje rozwinięcie odpowiedzi.
+- 
 Wygląd sekcji został dostosowany za pomocą CSS. Zastosowano m.in. selektor `.faq[open]`, który zmienia wygląd rozwiniętego elementu.
 ### Formularz kontaktowy 
 Na podstronie Kontakt znajduje się formularz kontaktowy zawierający cztery pola:
-- **Imię i nazwisko** – pole tekstowe (input type="text").
+- **Imię i nazwisko** – pole tekstowe (input type="text");
 - **Adres e-mail** – pole z podstawową walidacją poprawności adresu (input type="email").
 - **Temat wiadomości** – pole tekstowe (input type="text").
 - **Wiadomość** – wielowierszowe pole tekstowe (textarea).
+
 Do stylizacji formularza wykorzystano klasy Bootstrapa form-control i form-label. Pola formularza zostały rozmieszczone w responsywnym układzie – na większych ekranach imię i nazwisko oraz adres e-mail znajdują się obok siebie, natomiast na urządzeniach mobilnych są wyświetlane jedno pod drugim.
 #### Walidacja formularza
 Zastosowano następujące atrybuty:
@@ -67,6 +69,7 @@ Zastosowano następujące atrybuty:
 - type="email" – sprawdza podstawową poprawność formatu adresu e-mail.
 - minlength – określa minimalną liczbę znaków.
 - maxlength – określa maksymalną liczbę znaków.
+
 Wszystkie wymagane pola zostały oznaczone gwiazdką (*). Pod polami umieszczono również wskazówki informujące użytkownika o wymaganej długości tekstu.
 Dodatkowo zastosowano atrybut aria-describedby, który łączy pola formularza z ich opisami, zwiększając dostępność dla osób korzystających z czytników ekranu.
 Podczas nawigacji klawiaturą aktywne elementy są wyróżniane za pomocą pseudoklasy CSS :focus-visible.
