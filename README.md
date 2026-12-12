@@ -57,10 +57,10 @@ Sekcja została wykonana z wykorzystaniem elementów HTML5:
 Wygląd sekcji został dostosowany za pomocą CSS. Zastosowano m.in. selektor `.faq[open]`, który zmienia wygląd rozwiniętego elementu.
 ### Formularz kontaktowy 
 Na podstronie Kontakt znajduje się formularz kontaktowy zawierający cztery pola:
-- **Imię i nazwisko** – pole tekstowe (input type="text");
-- **Adres e-mail** – pole z podstawową walidacją poprawności adresu (input type="email").
-- **Temat wiadomości** – pole tekstowe (input type="text").
-- **Wiadomość** – wielowierszowe pole tekstowe (textarea).
+- **Imię i nazwisko** – pole tekstowe (input type="text"); pole powinno zawierać od 3 do 100 znaków
+- **Adres e-mail** – pole z podstawową walidacją poprawności adresu (input type="email"), która sprawdza, czy wpisany adres ma prawidłowy format (np. nazwa@example.com); w przypadku niepoprawnego formatu przeglądarka wyświetla komunikat i blokuje zatwierdzenie formularza; wprowadzono ograniczenie do max 150 znaków
+- **Temat wiadomości** – pole tekstowe (input type="text"); pole powinno zawierać od 5 do 120 znaków
+- **Wiadomość** – wielowierszowe pole tekstowe (textarea); pole powinno zawierać od 10 do 1400 znaków
 
 Do stylizacji formularza wykorzystano klasy Bootstrapa form-control i form-label. Pola formularza zostały rozmieszczone w responsywnym układzie – na większych ekranach imię i nazwisko oraz adres e-mail znajdują się obok siebie, natomiast na urządzeniach mobilnych są wyświetlane jedno pod drugim.
 #### Walidacja formularza
