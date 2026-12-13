@@ -20,15 +20,26 @@
     .hero h1 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; }
     .hero p { max-width: 31rem; font-size: 1.15rem; }
     .dane-kontaktowe {padding: 3rem 1rem;background: white;}
-    .kontakt-karty {display: grid; grid-template-columns: 1fr; gap: 1.5rem; max-width: 1100px; margin: 0 auto;}
-    .kontakt-karta {background: var(--jasny); border: 1px solid #d9e9ed; border-radius: .85rem; padding: 2rem; text-align: center; transition: transform 200ms ease, box-shadow 200ms ease; }
+    .kontakt-karty { display: grid; grid-template-columns: 1fr; gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+    .kontakt-karta {
+    background: var(--jasny);
+    border: 1px solid #d9e9ed;
+    border-radius: .85rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 180px;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
     .kontakt-karta:hover {transform: translateY(-4px);box-shadow: 0 8px 25px #183a4b18;}
     .kontakt-karta h3 {color: var(--granat); font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;}
     .kontakt-karta p, .kontakt-karta address {margin-bottom: 0;line-height: 1.8;font-style: normal;}
     .kontakt-karta a {color: var(--turkus);font-weight: 700;}
     .kontakt-karta a:hover {color: #006b7c; text-decoration: underline;}
     @media (min-width: 40rem) {.kontakt-karty {grid-template-columns: repeat(2, minmax(0, 1fr));}}
-    @media (min-width: 64rem) {.kontakt-karty {grid-template-columns: repeat(3, minmax(0, 1fr));}}
     @media (prefers-reduced-motion: reduce) {.kontakt-karta {transition: none;}
     .kontakt-karta:hover {transform: none;}}
     .przyciski-hero { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
@@ -90,7 +101,6 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     .dane-kontaktowe { padding: 0; }
     .kontakt-grid { max-width: 1140px; margin-inline: auto; gap: 3.5rem; }
-    .kontakt-karty { max-width: none; }
     .formularz-sekcja { width: 100%; }
     .formularz-sekcja > .tytul { margin-bottom: 1.5rem; }
     .formularz-panel {
@@ -171,6 +181,14 @@
                 </a>
             </p>
         </article>
+           <article class="kontakt-karta">
+            <h3>Godziny otwarcia</h3>
+            <p>
+                Poniedziałek–piątek: 9:00–17:00<br>
+                Sobota: 10:00–14:00<br>
+                Niedziela: nieczynne
+            </p>
+        </article>
 
     </div>
   </section>
@@ -209,11 +227,6 @@
         </div>
       </section>
     </div></section>
-  </main>
-  <footer>TravelGo · Kontakt: <a class="footer-link" href="mailto:kontakt@travelgo.pl">kontakt@travelgo.pl</a> <span aria-hidden="true">·</span> © 2026</footer>
-</body>
-</html>
-
   </main>
   <footer>TravelGo · Kontakt: <a class="footer-link" href="mailto:kontakt@travelgo.pl">kontakt@travelgo.pl</a> <span aria-hidden="true">·</span> © 2026</footer>
 </body>
