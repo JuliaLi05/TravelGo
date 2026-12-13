@@ -56,7 +56,7 @@
     .tresc-szeroka { max-width: 850px; margin: 0 auto; }
     .tresc-szeroka p { line-height: 1.8; }
     .wartosci { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin: 2rem 0; }
-    .wartosc { background: var(--jasny); border: 1px solid #d9e9ed; border-radius: .75rem; padding: 1.5rem; }
+    .wartosc { background: var(--jasny); border: 1px solid #d9e9ed; border-radius: .75rem; padding: 1.5rem; text-align: center; height: 100%; }
     .wartosc:last-child {grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 400px; }
     .wartosc h2 { font-size: 1.25rem; font-weight: 800; }
     .kontakt-grid {display: grid; grid-template-columns: 1fr; max-width: 900px; margin: 0 auto; gap: 2rem;}
@@ -73,7 +73,6 @@
     .faq > summary { cursor: pointer; font-weight: 700; }
     .faq[open] { background: var(--jasny); }
     .faq p { margin: 1rem 0 0; }
-    .wartosc {text-align: center; height: 100%;}
     @media (min-width: 40rem) { .oferty, .wartosci { grid-template-columns: repeat(2, minmax(0,1fr)); } }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
